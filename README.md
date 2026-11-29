@@ -1,16 +1,28 @@
-## Hi there 👋
 
-<!--
-**Panabordee/Panabordee** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img align="left" src="./cover.jpg" width="185" />
 
-Here are some ideas to get you started:
+### hey, i'm snowflex.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+just curious about how things work.
+
+computer engineering @ kmitl  
+network & cloud laboratory
+
+security / cloud / linux  
+currently exploring operating systems
+
+[CVE-2026-61397](https://www.cve.org/CVERecord?id=CVE-2026-61397)
+
+<br clear="both" />
+
+---
+
+<div align="center">
+
+### little things add up.
+
+<img src="https://raw.githubusercontent.com/Panabordee/Panabordee/output/winter.svg" width="100%" />
+
+<sub>sleep / debug / repeat</sub>
+
+</div>
